@@ -346,3 +346,10 @@ This project is licensed under the **MIT License**. See [LICENSE](LICENSE).
 <p align="center">
   Developed by <a href="https://github.com/Anon4You">Anon4You</a>
 </p>
+
+
+---
+
+## Project overview page
+
+A responsive HTML project overview is available in [project.html](./project.html). This file is separate from the original application and source code.
